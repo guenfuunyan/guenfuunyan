@@ -10,22 +10,25 @@
 ## About Me
 
 - Interested in software development, algorithms, and exploring different technologies.
-- Working across frontend, backend, scripting, data, and systems-oriented projects.
+- Experience across web applications, AI services, backend systems, numerical simulation, and algorithm implementation.
 - Always learning and building new things.
 
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,tailwind,graphql,nestjs,go,rust,py,aws" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,java,spring,graphql,nestjs,go,rust,py,aws" alt="Technology icons" />
 </div>
 
 ## Featured Repositories
 
-- [shallow-water-master](https://github.com/guenfuunyan/shallow-water-master) - A Python project.
-- [OOP_LAB](https://github.com/guenfuunyan/OOP_LAB) - Object-oriented programming exercises.
-- [RPGgame](https://github.com/guenfuunyan/RPGgame) - A Java project.
-- [Students_Attendance](https://github.com/guenfuunyan/Students_Attendance) - A Jupyter Notebook project.
-- [Genetic-Algorithm](https://github.com/guenfuunyan/Genetic-Algorithm) - A Python project exploring genetic algorithms.
+- [AI-Driven-Software-Project-Management](https://github.com/guenfuunyan/AI-Driven-Software-Project-Management) — An Agile/Scrum project-management platform combining React 18, Java/Spring Boot, Python/FastAPI, SQLite, OAuth2/JWT, RBAC, and a six-agent AI suite for requirements analysis, planning, task breakdown, risk, forecasting, and assignment.
+- [ai-motion-learning](https://github.com/guenfuunyan/ai-motion-learning) — A TypeScript-based learning platform under development for news feeds, chat, notifications, exercise submission, dual-video motion capture, AI grading, and realtime features.
+- [Genetic-Algorithm](https://github.com/guenfuunyan/Genetic-Algorithm) — Python implementations and experiments for genetic algorithms, including core, boundary, Gaussian, uniform, non-uniform, and comparison code.
+- [shallow-water-master](https://github.com/guenfuunyan/shallow-water-master) — A Python project exploring shallow-water equations with simulation and visualization tools.
+- [scalable-cell-free](https://github.com/guenfuunyan/scalable-cell-free) — MATLAB simulation code for scalable cell-free massive MIMO systems.
+- [RPGgame](https://github.com/guenfuunyan/RPGgame) — A Java RPG project.
+- [OOP_LAB](https://github.com/guenfuunyan/OOP_LAB) — Object-oriented programming laboratory exercises.
+- [Students_Attendance](https://github.com/guenfuunyan/Students_Attendance) — A Jupyter Notebook project related to student attendance.
 
 ## GitHub Activity
 
