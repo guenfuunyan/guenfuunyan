@@ -1,37 +1,43 @@
-<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
+# Hi, I'm guenfuunyan 👋
 
-###
+<div align="center">
 
-<div data-importer="techs" align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="60" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
+[![GitHub followers](https://img.shields.io/github/followers/guenfuunyan?style=for-the-badge&logo=github)](https://github.com/guenfuunyan)
+[![Profile views](https://komarev.com/ghpvc/?username=guenfuunyan&style=for-the-badge&color=0e75b6)](https://github.com/guenfuunyan)
+
 </div>
 
-###
+## About Me
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
+- Interested in software development, algorithms, and exploring different technologies.
+- Working across frontend, backend, scripting, data, and systems-oriented projects.
+- Always learning and building new things.
+
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,tailwind,graphql,nestjs,go,rust,py,aws" alt="Technology icons" />
 </div>
 
-###
+## Featured Repositories
+
+- [shallow-water-master](https://github.com/guenfuunyan/shallow-water-master) - A Python project.
+- [OOP_LAB](https://github.com/guenfuunyan/OOP_LAB) - Object-oriented programming exercises.
+- [RPGgame](https://github.com/guenfuunyan/RPGgame) - A Java project.
+- [Students_Attendance](https://github.com/guenfuunyan/Students_Attendance) - A Jupyter Notebook project.
+- [Genetic-Algorithm](https://github.com/guenfuunyan/Genetic-Algorithm) - A Python project exploring genetic algorithms.
+
+## GitHub Activity
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=guenfuunyan&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guenfuunyan&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+</div>
+
+## Connect
+
+- [GitHub](https://github.com/guenfuunyan)
+
+---
+
+<div align="center">Thanks for visiting my profile!</div>
